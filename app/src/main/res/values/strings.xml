@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">GUI</string>
+    <string name="accessibility_service_description">AutoGLM Phone Agent - 允许应用自动控制手机完成任务。需要此权限来执行点击、滑动、截图等操作。</string>
+    
+    <!-- Welcome Fragment -->
+    <string name="welcome_subtitle">AI 驱动的手机自动化助手</string>
+    
+    <string name="usage_statement_title">⚠️ 使用声明</string>
+    <string name="usage_statement_content">📌 项目说明\n本应用基于 Open-AutoGLM 项目优化开发，将 Python 版本完整迁移为 Android 原生应用，实现了无需 PC 的端上独立运行。\n\n原项目地址：https://github.com/zai-org/Open-AutoGLM?tab=readme-ov-file⚠️ 免责声明\n本应用仅供学习研究使用，请勿用于任何违法违规用途。\n\n• 使用本应用即表示您同意承担所有风险\n• 请勿在生产环境或重要账号上使用\n• 建议在测试设备上进行实验\n• 开发者不对任何损失负责\n\n✨ 主要优化\n• 无需 PC：完全在手机端运行\n• 智能启动：自动搜索桌面图标\n• 浮动日志：实时查看执行状态\n• 任务历史：保存所有执行记录\n• Android 16 支持：兼容最新系统</string>
+    
+    <string name="quick_start_title">🚀 快速开始</string>
+    <string name="quick_start_content">1️⃣ 配置模型 API\n   • 前往"环境配置"页面\n   • 填写 Base URL、Model 和 API Key\n   • 推荐使用 ModelScope 免费 API\n   • 点击"🔍 检查全部"确认环境\n\n2️⃣ 开启必要权限\n   • ✅ 无障碍服务（必需）\n   • ✅ 截图权限（必需）\n   • ⚠️ 悬浮窗权限（可选，用于实时日志）\n\n3️⃣ 配置输入法（推荐）\n   方案 A：Shizuku 自动切换（推荐）\n   • 安装 Shizuku 应用\n   • 启动 Shizuku 服务\n   • 授权本应用\n   • 安装并启用 ADB Keyboard\n   • ✨ 优势：全自动，无需手动切换\n\n   方案 B：手动切换\n   • 安装并启用 ADB Keyboard\n   • 任务前手动切换到 ADB Keyboard\n   • 任务后手动切换回常用输入法\n\n4️⃣ 截图保存设置（可选）\n   • 勾选"保存截图"复选框\n   • 点击"✅ 已授权"按钮测试截图\n   • 截图将保存到 Pictures/AutoGLM\n   • 点击 📂 按钮查看保存位置\n   • 💡 建议：调试时开启，正常使用时关闭\n\n5️⃣ 执行任务\n   • 前往"任务执行"页面\n   • 输入任务描述（如：打开微信）\n   • 点击"▶️ 开始"按钮\n   • 观察浮动窗口或日志输出</string>
+    
+    <string name="faq_title">❓ 常见问题</string>
+    <string name="faq_content">Q1: 为什么需要无障碍服务？\nA: 用于模拟点击、滑动等操作，这是应用控制手机的核心权限。\n\nQ2: 截图权限有什么用？\nA: AI 需要看到屏幕内容才能决策下一步操作。\n\nQ3: 什么是 Shizuku？为什么推荐使用？\nA: Shizuku 是一个开源工具，可以实现自动输入法切换。使用 Shizuku 后，任务执行时会自动切换到 ADB Keyboard，结束后自动恢复原输入法，无需手动操作。\n\nQ4: 不使用 Shizuku 可以吗？\nA: 可以。不使用 Shizuku 时，需要在任务执行前手动切换到 ADB Keyboard，任务结束后手动切换回常用输入法。\n\nQ5: Shizuku 如何启动？\nA: 打开 Shizuku 应用，点击"启动"按钮。需要开启无线调试（Android 11+）或使用 ADB 命令启动。详见"环境配置"页面的 Shizuku 帮助。\n\nQ6: 如何测试截图功能？\nA: 勾选"保存截图"，点击"✅ 已授权"按钮，会自动截图并保存。\n\nQ7: 截图保存在哪里？\nA: Pictures/AutoGLM 文件夹，可用相册或文件管理器查看。\n\nQ8: 任务操控失灵怎么办？\nA: 勾选"保存截图"，执行任务时会保存每一步的截图到 Pictures/AutoGLM，可以查看截图了解 AI 的操作过程，帮助排查问题。\n\nQ9: 保存截图会影响性能吗？\nA: 会略微增加存储占用和执行时间。建议调试时开启，正常使用时关闭。每次启动应用默认关闭。\n\nQ10: API 连接失败怎么办？\nA: 检查网络连接、Base URL 格式、API Key 是否正确。不要使用本地地址（127.0.0.1）。\n\nQ11: 文本输入失败怎么办？\nA: 确认已安装并启用 ADB Keyboard。如果使用 Shizuku，确认 Shizuku 状态为"✅ 已就绪"。\n\nQ12: 任务执行失败？\nA: 查看日志输出，确认所有权限已开启。检查任务描述是否清晰具体。\n\nQ13: 如何停止任务？\nA: 点击"⏹️ 停止"按钮。任务停止后会自动恢复原输入法（如果使用 Shizuku）。\n\nQ14: 浮动窗口有什么用？\nA: 实时显示任务执行日志，方便查看 AI 的思考和操作过程。可以在"环境配置"中授权悬浮窗权限。\n\nQ15: 支持哪些 Android 版本？\nA: Android 7.0 (API 24) 及以上版本。推荐 Android 11+ 以获得最佳体验（支持无线调试启动 Shizuku）。</string>
+    
+    <string name="btn_go_to_config">立即去配置 →</string>
+    
+    <!-- First Launch Dialog -->
+    <string name="first_launch_title">欢迎使用 GUI</string>
+    <string name="first_launch_message">本应用使用 AI 模型自动控制手机完成任务。\n\n⚠️ 重要提示：\n• 仅供学习研究使用\n• 请勿用于违法违规用途\n• 建议在测试设备上使用\n• 使用前请仔细阅读使用声明\n\n点击"我已了解"继续使用。</string>
+    <string name="btn_understood">我已了解</string>
+    
+    <!-- Navigation -->
+    <string name="nav_welcome">使用必读</string>
+    <string name="nav_config">环境配置</string>
+    <string name="nav_task">任务执行</string>
+    <string name="nav_history">数据存储</string>
+    
+    <!-- Task Fragment -->
+    <string name="task_hint">输入任务描述，例如：打开微信发送消息</string>
+    <string name="btn_start">开始</string>
+    <string name="btn_stop">停止</string>
+    <string name="btn_clear_log">清空日志</string>
+    <string name="log_empty_state">还没有任何任务日志\n\n请先配置模型 API 并执行任务</string>
+    
+    <!-- Config Fragment -->
+    <string name="label_base_url">Base URL:</string>
+    <string name="label_model">Model 名称:</string>
+    <string name="label_api_key">API Key:</string>
+    <string name="hint_base_url">https://api-inference.modelscope.cn/v1</string>
+    <string name="hint_model">ZhipuAI/AutoGLM-Phone-9B</string>
+    <string name="hint_api_key">输入你的 API Key</string>
+    <string name="btn_save">保存配置</string>
+    <string name="btn_check_all">检查全部</string>
+    <string name="btn_toggle_api_key">👁️</string>
+    
+    <!-- Environment Check -->
+    <string name="env_check_title">📋 环境检查</string>
+    <string name="model_config_title">⚙️ 模型配置</string>
+    
+    <!-- Help Dialogs -->
+    <string name="help_accessibility_title">无障碍服务说明</string>
+    <string name="help_accessibility_message">无障碍服务用于：\n• 模拟点击、滑动操作\n• 获取屏幕内容\n• 控制应用启动\n\n如何开启：\n1. 点击"去设置"按钮\n2. 找到"GUI"\n3. 打开开关\n4. 返回应用</string>
+    
+    <string name="help_screenshot_title">截图权限说明</string>
+    <string name="help_screenshot_message">截图权限用于：\n• 捕获屏幕内容\n• 让 AI 看到当前界面\n• 做出正确的操作决策\n\n如何授权：\n1. 点击"授权"按钮\n2. 在弹出对话框中选择"立即开始"\n3. 权限将自动保存</string>
+    
+    <string name="help_overlay_title">悬浮窗权限说明</string>
+    <string name="help_overlay_message">悬浮窗权限用于：\n• 显示实时日志窗口\n• 查看任务执行状态\n• 不影响 AI 操作\n\n如何授权：\n1. 点击"授予权限"按钮\n2. 在设置中找到本应用\n3. 打开"允许显示在其他应用上层"</string>
+    
+    <string name="help_adb_keyboard_title">ADB Keyboard 说明</string>
+    <string name="help_adb_keyboard_message">ADB Keyboard 是什么？\n• 专为自动化设计的输入法\n• 提供更可靠的文本输入\n• 可选安装，非必需\n\n为什么推荐安装？\n• 提高文本输入成功率\n• 支持特殊字符和多语言\n• 避免系统输入法干扰\n\n如何安装？\n1. 下载 ADBKeyboard.apk\n2. 安装到手机\n3. 无需额外配置\n\n注意：\n• 未安装时会自动使用系统输入法\n• 不影响正常使用\n• 仅在需要时推荐安装</string>
+    
+    <string name="btn_go_settings">去设置</string>
+    <string name="btn_grant_permission">授予权限</string>
+    <string name="btn_cancel">取消</string>
+    <string name="btn_later">稍后</string>
+    <string name="btn_download">下载安装</string>
+    
+    <!-- API Help -->
+    <string name="api_help_title">获取免费 API Key</string>
+    <string name="api_help_content">使用声明\n--------\n本项目仅供研究和学习使用。严禁用于非法获取信息、干扰系统或任何违法活动。\n\n步骤 1: 访问模型页面\n-------------------\n访问以下链接：\nhttps://modelscope.cn/models/ZhipuAI/AutoGLM-Phone-9B\n\n步骤 2: 创建免费实例\n-------------------\n1. 点击页面上的 "Notebook快速开发" 按钮\n2. 选择 "免费创建实例"\n\n步骤 3: 配置实例\n-------------------\n1. 请选择 "启动实例" -> "免费实例环境"\n2. 选择 "PAI-DSW"\n3. 选择 "长期使用"\n4. 点击 "创建"\n\n步骤 4: 启动实例\n-------------------\n创建成功后，点击 "启动" 按钮启动实例。\n\n步骤 5: 获取 API Key\n-------------------\n1. 返回到模型界面\n2. 点击右侧的 "推理 API-Inference"\n3. 查看代码范例：\n   - 如果代码中已经有完整的 api_key=\'ms-xxxxxx\'，可以直接复制使用\n   - 如果没有，点击 "在 Notebook 中打开" 按钮，在 Notebook 中运行代码即可获取 API Key\n\n步骤 6: 在 GUI 中使用\n-------------------\n1. 在 "模型配置" 面板中：\n   - API Key：粘贴您获取的 API Key（格式：ms-xxxxxx）\n2. 点击 "保存配置" 保存设置\n\n注意事项\n--------\n• API Key 是私密信息，请妥善保管，不要分享给他人\n• 免费实例有使用限制，请合理使用\n• 如果 API Key 过期，请按照上述步骤重新获取</string>
+</resources>
